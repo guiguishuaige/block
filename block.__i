@@ -1,0 +1,1 @@
+"source\block.c" BROWSE DEBUG OBJECTEXTEND PRINT(.\block.lst) OBJECT(block.obj)

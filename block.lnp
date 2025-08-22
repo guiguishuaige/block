@@ -1,0 +1,5 @@
+"STARTUP.obj",
+"block.obj",
+".\source\STCBSP_V3.6b.LIB" 
+TO "block" 
+RAMSIZE(256) 

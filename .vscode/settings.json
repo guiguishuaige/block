@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "music.h": "c",
+        "sys.h": "c",
+        "hall.h": "c",
+        "vib.h": "c",
+        "stepmotor.h": "c",
+        "ir.h": "c",
+        "adc.h": "c",
+        "displayer.h": "c"
+    }
+}
