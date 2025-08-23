@@ -8,10 +8,31 @@ Project File Date:  08/22/2025
 
 <h2>Output:</h2>
 Build target 'Target 1'
-assembling STARTUP.A51...
 compiling block.c...
-source\block.c(1): warning C318: can't open file 'test.h'
-source\block.c(4): error C129: missing ';' before 'SysClock'
+source\block.c(10): error C141: syntax error near '='
+Target not created
+Build target 'Target 1'
+compiling block.c...
+source\block.c(30): error C193: '=': illegal type conversion from/to 'void'
+Target not created
+Build target 'Target 1'
+compiling block.c...
+source\block.c(10): error C141: syntax error near '='
+source\block.c(29): error C141: syntax error near '='
+Target not created
+Build target 'Target 1'
+compiling block.c...
+source\block.c(3): error C141: syntax error near 'code'
+source\block.c(4): error C141: syntax error near 'code'
+source\block.c(5): error C141: syntax error near 'code'
+source\block.c(6): error C141: syntax error near 'code'
+Target not created
+Build target 'Target 1'
+compiling block.c...
+source\block.c(3): error C141: syntax error near 'char'
+source\block.c(4): error C141: syntax error near 'char'
+source\block.c(5): error C141: syntax error near 'char'
+source\block.c(6): error C141: syntax error near 'code'
 Target not created
 Build target 'Target 1'
 compiling block.c...
@@ -34,9 +55,11 @@ linking...
     SEGMENT: ?PR?CLRBEEPPIN?SYS
 *** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
     SEGMENT: ?PR?GETSYSPERFORMANCE?SYS
-Program Size: data=54.7 xdata=141 code=2863
+Program Size: data=58.7 xdata=141 code=2876
+creating hex file from "block"...
 "block" - 0 Error(s), 9 Warning(s).
 Build target 'Target 1'
+compiling block.c...
 linking...
 *** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
     SEGMENT: ?PR?_LEDPRINT?DISPLAYER
@@ -56,6 +79,78 @@ linking...
     SEGMENT: ?PR?CLRBEEPPIN?SYS
 *** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
     SEGMENT: ?PR?GETSYSPERFORMANCE?SYS
-Program Size: data=54.7 xdata=141 code=2863
+Program Size: data=68.7 xdata=141 code=2966
+creating hex file from "block"...
+"block" - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+compiling block.c...
+linking...
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_LEDPRINT?DISPLAYER
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_SEG7SETMODE?DISPLAYER
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_LEDSETMODE?DISPLAYER
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?GETULTRASONIC?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?GETBEEPTIMER?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_SETBEEPTIMER?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_SETCCP0?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?CLRBEEPPIN?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?GETSYSPERFORMANCE?SYS
+Program Size: data=68.7 xdata=141 code=2948
+creating hex file from "block"...
+"block" - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+compiling block.c...
+linking...
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_LEDPRINT?DISPLAYER
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_SEG7SETMODE?DISPLAYER
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_LEDSETMODE?DISPLAYER
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?GETULTRASONIC?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?GETBEEPTIMER?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_SETBEEPTIMER?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_SETCCP0?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?CLRBEEPPIN?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?GETSYSPERFORMANCE?SYS
+Program Size: data=68.7 xdata=141 code=2966
+creating hex file from "block"...
+"block" - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+compiling block.c...
+linking...
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_LEDPRINT?DISPLAYER
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_SEG7SETMODE?DISPLAYER
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_LEDSETMODE?DISPLAYER
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?GETULTRASONIC?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?GETBEEPTIMER?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_SETBEEPTIMER?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_SETCCP0?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?CLRBEEPPIN?SYS
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?GETSYSPERFORMANCE?SYS
+Program Size: data=68.7 xdata=141 code=2966
 creating hex file from "block"...
 "block" - 0 Error(s), 9 Warning(s).
